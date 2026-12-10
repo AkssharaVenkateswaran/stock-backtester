@@ -2,7 +2,7 @@
 
 A small Python backtesting engine that tests a rule-based mean-reversion strategy on daily price data, built to ask a simple question honestly: *does a strong-looking result survive being checked?*
 
-**Stack:** Python, pandas, NumPy, yfinance
+**Stack:** Python, pandas, NumPy, yfinance, Streamlit, Plotly
 
 ---
 
@@ -43,8 +43,9 @@ A buy signal needs **all** of these to be true:
 ## How to run
 
 ```bash
-pip install numpy pandas yfinance
-python [backtester_filter_on.py]
+pip install -r requirements.txt
+streamlit run app.py          # interactive dashboard
+python backtest_engine.py     # prints results in the terminal
 ```
 
 Each file prints strategy performance, a benchmark comparison and trade diagnostics.
