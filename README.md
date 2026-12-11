@@ -2,6 +2,8 @@
 
 A small Python backtesting engine that tests a rule-based mean-reversion strategy on daily price data, built to ask a simple question honestly: *does a strong-looking result survive being checked?*
 
+**Live Dashboard:** https://stock-backtester-01.streamlit.app/
+
 **Stack:** Python, pandas, NumPy, yfinance, Streamlit, Plotly
 
 ---
